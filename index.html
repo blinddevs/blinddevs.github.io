@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Street Fire Arena, an online audio fighting game</title>
+<meta name="description" content="Street Fire Arena is a free online multiplayer audio fighting game for blind and low vision players, for Windows and Linux.">
+<style>
+  html { background: #ffffff; }
+  body {
+    color: #1a1a1a;
+    background: #ffffff;
+    font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.65;
+    margin: 0 auto;
+    padding: 1.5rem 1.25rem 3rem;
+    max-width: 44rem;
+  }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 0.25rem; }
+  h2 { font-size: 1.35rem; line-height: 1.3; margin: 2.25rem 0 0.5rem; }
+  p, li { margin: 0 0 0.9rem; }
+  .tagline { font-size: 1.2rem; margin: 0 0 1.5rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin-bottom: 0.5rem; }
+  a { color: #0b4fa8; text-decoration: underline; }
+  a:visited { color: #5b2d8e; }
+  a:hover, a:focus { color: #06316b; }
+  a:focus-visible { outline: 3px solid #0b4fa8; outline-offset: 2px; }
+  code { font-family: ui-monospace, Consolas, "Courier New", monospace; font-size: 1rem; background: #f2f2f2; padding: 0.1rem 0.3rem; border-radius: 3px; }
+  .server { font-size: 1.1rem; }
+  footer { margin-top: 2.5rem; border-top: 1px solid #d0d0d0; padding-top: 1rem; font-size: 1rem; }
+</style>
+</head>
+<body>
+<h1>Street Fire Arena</h1>
+<p class="tagline">A free online fighting game that you play by ear.</p>
+
+<main>
+<h2>What it is</h2>
+<p>Street Fire Arena is an online multiplayer fighting game for blind and low vision players. There is nothing to look at. You hear the arena around you in stereo, and the game speaks its menus, the other players and what happens in a fight.</p>
+<p>It is written by hand in NVGT by Soham Mondal, with no AI written code. It runs on Windows and on Linux.</p>
+<p>Everyone plays in one shared arena. You drop in and out whenever you like, and it is free for all rather than one against one matches.</p>
+
+<h2>Download</h2>
+<p>The newest build is always on the <a href="https://github.com/blinddevs/sfa-releases/releases/latest">latest release page</a>. That link opens the current version by itself, so you never have to look for a version number.</p>
+<ul>
+  <li>Windows: download <code>StreetFireArena-windows.zip</code>, unzip it, and run <code>game.exe</code>.</li>
+  <li>Linux: download <code>StreetFireArena-linux.tar.gz</code>, extract it, and run <code>game</code>.</li>
+</ul>
+<p>Each archive has a matching <code>.sha256</code> file next to it if you want to check what you downloaded.</p>
+<p>This is a development build, so expect rough edges. The release page says what changed in each version.</p>
+
+<h2>How to play</h2>
+<p>There is nothing to set up to play with other people. A fresh copy joins the public arena on its own, at <span class="server">130.210.7.27 port 10029</span>.</p>
+<p>If you want to play on a different server, open the online menu and use &ldquo;Set server address&rdquo;.</p>
+<p>Start the game, let it connect, and you are in the arena with whoever is there. The game speaks its menus and tells you what is happening as you play.</p>
+
+<h2>Updates</h2>
+<p>The game checks the release page when it starts. If there is a newer build it downloads it, checks it against its checksum, and uses it the next time you start the game. Nothing is replaced while you are playing, the previous version is kept in a backup folder next to the game, and your settings and saves are left alone.</p>
+
+<h2>About</h2>
+<p>Street Fire Arena is made by Soham Mondal, who is sightless-coders on GitHub. The game's source is private. The <a href="https://github.com/blinddevs/sfa-releases">release repository</a> holds the player builds and their checksums.</p>
+</main>
+
+<footer>
+<p>Street Fire Arena. Free to play.</p>
+</footer>
+</body>
+</html>
